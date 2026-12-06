@@ -25,10 +25,10 @@ jobs:
 
     - name: Build EXE
       run: |
-        pyinstaller --onefile --noconsole --name "ТвояФамилия-КП ИИС" main.py
+        pyinstaller --onefile --noconsole --name "Kursovaya_IIS" app.py
 
     - name: Upload artifact
       uses: actions/upload-artifact@v4
       with:
         name: windows-exe
-        path: dist/Целикова-КП ИИС.exe
+        path: dist/Kursovaya_IIS.exe
